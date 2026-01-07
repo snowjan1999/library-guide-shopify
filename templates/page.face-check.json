@@ -1,0 +1,14 @@
+{
+  "sections": {
+    "main": {
+      "type": "faceseek-widget",
+      "settings": {
+        "heading": "Tracing an image's origin",
+        "widget": "ai"
+      }
+    }
+  },
+  "order": [
+    "main"
+  ]
+}
